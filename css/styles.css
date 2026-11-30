@@ -1,0 +1,193 @@
+
+/* Estilos generales de la página */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+}
+
+/* Contenedor principal */
+.contenedor {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Sección de progreso */
+.seccion-progreso {
+    margin-bottom: 25px;
+}
+
+.contadores {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.contadores p {
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+/* Barra de progreso */
+.barra-progreso {
+    width: 100%;
+    height: 20px;
+    background-color: #dddddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.progreso {
+    width: 0%;
+    height: 100%;
+    background-color: #4caf50;
+    border-radius: 10px;
+}
+
+/* Texto del porcentaje */
+#porcentaje {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Formulario para agregar tareas */
+#formulario-tarea {
+    display: flex;
+    gap: 10px;
+}
+
+#input-tarea {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2196f3;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1976d2;
+}
+
+/* Mensaje de error */
+#mensaje-error {
+    color: red;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Lista de tareas */
+#lista-tareas {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#mensaje-vacio {
+    text-align: center;
+    color: #777777;
+}
+
+/* Diseño para celulares */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .contenedor {
+        padding: 15px;
+    }
+
+    .contadores {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    #formulario-tarea {
+        flex-direction: column;
+    }
+
+    #btn-agregar {
+        width: 100%;
+    }
+}
+
+
+/* Apariencia de cada tarea */
+.tarea {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+/* Texto de la tarea */
+.tarea span {
+    flex: 1;
+    min-width: 120px;
+}
+
+/* Tarea completada */
+.tarea.completada {
+    background-color: #d4edda;
+}
+
+.tarea.completada span {
+    text-decoration: line-through;
+    color: #666666;
+}
+
+/* Botones de las tareas */
+.btn-completar {
+    background-color: #4caf50;
+}
+
+.btn-completar:hover {
+    background-color: #388e3c;
+}
+
+.btn-eliminar {
+    background-color: #f44336;
+}
+
+.btn-eliminar:hover {
+    background-color: #d32f2f;
+}
+
+/* Botón deshabilitado */
+.btn-completar:disabled {
+    background-color: #999999;
+    cursor: not-allowed;
+}
